@@ -1,0 +1,205 @@
+/* =================================
+   SMART FUTURE SCHOOL
+   CREAM GOLD THEME
+================================= */
+
+/* CUSTOM VARIABLES */
+:root {
+    --brand-primary: #B18A45;
+    --brand-primary-dark: #80612F;
+    --brand-accent: #D8BA7A;
+    --brand-background: #F8F3E9;
+    --brand-surface: #FFFCF6;
+    --brand-text: #493C2B;
+    --brand-muted: #817664;
+    --brand-radius: 16px;
+}
+
+/* GLOBAL */
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: var(--brand-surface);
+    color: var(--brand-text);
+    line-height: 1.7;
+}
+
+/* NAVBAR */
+.brand-navbar {
+    background-color: var(--brand-primary-dark);
+}
+
+.brand-navbar .navbar-brand {
+    color: #FFF9ED;
+    letter-spacing: 0.5px;
+}
+
+.brand-navbar .nav-link {
+    color: rgba(255, 249, 237, 0.85);
+    transition: 0.3s;
+}
+
+.brand-navbar .nav-link:hover,
+.brand-navbar .nav-link.active {
+    color: var(--brand-accent);
+}
+
+/* HERO */
+.hero-section {
+    background-color: var(--brand-background);
+}
+
+.hero-section h1 {
+    color: var(--brand-primary-dark);
+    font-weight: 700;
+}
+
+.hero-section p {
+    color: var(--brand-muted);
+}
+
+.hero-image {
+    width: 100%;
+    height: 320px;
+    object-fit: contain;
+    background-color: #FFFDF8;
+    border-radius: var(--brand-radius);
+    padding: 10px;
+    box-shadow: 0 8px 25px rgba(120, 91, 43, 0.12);
+}
+
+/* SECTION LABEL */
+.section-label {
+    display: block;
+    color: var(--brand-primary);
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 1.8px;
+    margin-bottom: 8px;
+}
+
+/* BUTTON */
+.btn-brand {
+    background-color: var(--brand-primary);
+    border-color: var(--brand-primary);
+    color: white;
+    border-radius: 9px;
+    padding: 10px 20px;
+    transition: all 0.3s ease;
+}
+
+.btn-brand:hover {
+    background-color: var(--brand-primary-dark);
+    border-color: var(--brand-primary-dark);
+    color: white;
+    transform: translateY(-2px);
+}
+
+/* SCHOOL CARD */
+.school-card {
+    height: 100%;
+    background-color: var(--brand-surface);
+    border: 1px solid #E9DFC9;
+    border-radius: var(--brand-radius);
+    overflow: hidden;
+    box-shadow: 0 5px 18px rgba(120, 91, 43, 0.07);
+    transition: transform 0.3s ease,
+                box-shadow 0.3s ease;
+}
+
+.school-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 12px 28px rgba(120, 91, 43, 0.16);
+}
+
+.school-card .card-img-top {
+    width: 100%;
+    height: 220px;
+    object-fit: contain;
+    background-color: #F5EFE3;
+    padding: 8px;
+}
+
+.school-card .card-body {
+    padding: 22px;
+}
+
+.school-card h3 {
+    color: var(--brand-primary-dark);
+    font-weight: 700;
+}
+
+.school-card p {
+    color: var(--brand-muted);
+}
+
+/* CONTACT */
+.contact-section {
+    background-color: var(--brand-background);
+}
+
+.contact-section h2 {
+    color: var(--brand-primary-dark);
+}
+
+/* ALERT */
+.alert-info {
+    background-color: #F4EBD8;
+    border-color: #E4D2AF;
+    color: #72572F;
+}
+
+/* MODAL */
+.modal-content {
+    border: 1px solid #E9DFC9;
+    border-radius: var(--brand-radius);
+    overflow: hidden;
+}
+
+.modal-header {
+    background-color: var(--brand-primary-dark);
+    color: white;
+}
+
+.modal-header .btn-close {
+    filter: brightness(0) invert(1);
+}
+
+.modal-body {
+    background-color: var(--brand-surface);
+}
+
+/* FOOTER */
+.brand-footer {
+    background-color: var(--brand-primary-dark);
+    color: #FFF9ED;
+}
+
+/* RESPONSIVE */
+
+/* MOBILE */
+@media (max-width: 767px) {
+    .hero-section h1 {
+        font-size: 2rem;
+    }
+
+    .hero-image {
+        height: 240px;
+    }
+}
+
+/* TABLET */
+@media (min-width: 768px) {
+    .hero-section h1 {
+        font-size: 2.7rem;
+    }
+}
+
+/* DESKTOP */
+@media (min-width: 992px) {
+    .hero-section h1 {
+        font-size: 3.2rem;
+    }
+}

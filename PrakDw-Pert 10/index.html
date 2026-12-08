@@ -1,0 +1,413 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Future School</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg navbar-dark brand-navbar sticky-top">
+    <div class="container">
+        <a class="navbar-brand fw-bold" href="#">
+            Smart Future School
+        </a>
+
+        <button class="navbar-toggler" type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#navbarSchool"
+            aria-controls="navbarSchool"
+            aria-expanded="false"
+            aria-label="Buka menu">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbarSchool">
+            <ul class="navbar-nav ms-auto">
+                <li class="nav-item">
+                    <a class="nav-link active" href="#beranda">Beranda</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="#profil">Profil</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="#informasi">Informasi</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="#kontak">Kontak</a>
+                </li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<main>
+
+<!-- HEADER / HERO -->
+<header id="beranda" class="hero-section">
+    <div class="container py-5">
+        <div class="row align-items-center g-4">
+
+            <div class="col-12 col-lg-6">
+                <span class="section-label">WELCOME TO OUR SCHOOL</span>
+
+                <h1 class="display-5 fw-bold">
+                    Smart Future School
+                </h1>
+
+                <p class="text-secondary">
+                    Membangun generasi cerdas, kreatif, dan berprestasi
+                    melalui pendidikan berkualitas serta lingkungan
+                    belajar yang modern dan nyaman.
+                </p>
+
+                <a href="#profil" class="btn btn-brand">
+                    Jelajahi Sekolah
+                </a>
+            </div>
+
+            <div class="col-12 col-lg-6">
+                <img src="images/hero.jpg"
+                    class="img-fluid hero-image"
+                    alt="Gedung Smart Future School">
+            </div>
+
+        </div>
+    </div>
+</header>
+
+<!-- ALERT -->
+<section class="container mt-4">
+    <div class="alert alert-info alert-dismissible fade show"
+        role="alert">
+        <strong>Informasi!</strong>
+        Pendaftaran peserta didik baru Smart Future School
+        telah dibuka.
+
+        <button type="button" class="btn-close"
+            data-bs-dismiss="alert" aria-label="Tutup">
+        </button>
+    </div>
+</section>
+
+<!-- PROFIL SEKOLAH -->
+<section id="profil" class="py-5">
+    <div class="container">
+
+        <div class="mb-4">
+            <span class="section-label">SCHOOL PROFILE</span>
+            <h2 class="fw-bold">Tentang Sekolah Kami</h2>
+            <p class="text-secondary">
+                Mengenal lebih dekat program dan keunggulan
+                Smart Future School.
+            </p>
+        </div>
+
+        <!-- ENAM CARD -->
+        <div id="informasi" class="row g-4">
+
+            <!-- CARD 1 -->
+            <div class="col-12 col-md-6 col-lg-4">
+                <div class="card school-card h-100">
+                    <img src="images/akademik.jpg"
+                        class="card-img-top"
+                        alt="Program akademik">
+
+                    <div class="card-body">
+                        <h3 class="h5 fw-bold">Akademik</h3>
+                        <p class="text-secondary">
+                            Program pembelajaran sekolah yang berkualitas
+                            untuk meningkatkan pengetahuan dan kemampuan
+                            akademik siswa.
+                        </p>
+
+                        <button class="btn btn-brand"
+                            data-bs-toggle="modal"
+                            data-bs-target="#modalAkademik">
+                            Selengkapnya
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- CARD 2 -->
+            <div class="col-12 col-md-6 col-lg-4">
+                <div class="card school-card h-100">
+                    <img src="images/ekstrakurikuler.jpg"
+                        class="card-img-top"
+                        alt="Ekstrakurikuler">
+
+                    <div class="card-body">
+                        <h3 class="h5 fw-bold">Ekstrakurikuler</h3>
+                        <p class="text-secondary">
+                            Kegiatan di luar jam pelajaran untuk
+                            mengembangkan minat, bakat, kreativitas,
+                            dan kemampuan bekerja sama.
+                        </p>
+
+                        <button class="btn btn-brand"
+                            data-bs-toggle="modal"
+                            data-bs-target="#modalEkskul">
+                            Selengkapnya
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- CARD 3 -->
+            <div class="col-12 col-md-6 col-lg-4">
+                <div class="card school-card h-100">
+                    <img src="images/fasilitas.jpg"
+                        class="card-img-top"
+                        alt="Fasilitas sekolah">
+
+                    <div class="card-body">
+                        <h3 class="h5 fw-bold">Fasilitas</h3>
+                        <p class="text-secondary">
+                            Fasilitas sekolah meliputi laboratorium,
+                            perpustakaan, dan ruang kelas yang
+                            mendukung proses pembelajaran.
+                        </p>
+
+                        <button class="btn btn-brand"
+                            data-bs-toggle="modal"
+                            data-bs-target="#modalFasilitas">
+                            Selengkapnya
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- CARD 4 -->
+            <div class="col-12 col-md-6 col-lg-4">
+                <div class="card school-card h-100">
+                    <img src="images/prestasi.jpg"
+                        class="card-img-top"
+                        alt="Prestasi sekolah">
+
+                    <div class="card-body">
+                        <h3 class="h5 fw-bold">Prestasi</h3>
+                        <p class="text-secondary">
+                            Pencapaian siswa dan sekolah dalam berbagai
+                            bidang akademik maupun nonakademik
+                            melalui kompetisi dan perlombaan.
+                        </p>
+
+                        <button class="btn btn-brand"
+                            data-bs-toggle="modal"
+                            data-bs-target="#modalPrestasi">
+                            Selengkapnya
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- CARD 5 -->
+            <div class="col-12 col-md-6 col-lg-4">
+                <div class="card school-card h-100">
+                    <img src="images/pengajar.jpg"
+                        class="card-img-top"
+                        alt="Tenaga pengajar">
+
+                    <div class="card-body">
+                        <h3 class="h5 fw-bold">Tenaga Pengajar</h3>
+                        <p class="text-secondary">
+                            Informasi mengenai guru dan staf sekolah
+                            yang profesional dalam membimbing
+                            perkembangan peserta didik.
+                        </p>
+
+                        <button class="btn btn-brand"
+                            data-bs-toggle="modal"
+                            data-bs-target="#modalPengajar">
+                            Selengkapnya
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- CARD 6 -->
+            <div class="col-12 col-md-6 col-lg-4">
+                <div class="card school-card h-100">
+                    <img src="images/kegiatan.jpg"
+                        class="card-img-top"
+                        alt="Kegiatan sekolah">
+
+                    <div class="card-body">
+                        <h3 class="h5 fw-bold">Kegiatan Sekolah</h3>
+                        <p class="text-secondary">
+                            Berbagai aktivitas dan acara sekolah
+                            yang memberikan pengalaman belajar
+                            menyenangkan bagi siswa.
+                        </p>
+
+                        <button class="btn btn-brand"
+                            data-bs-toggle="modal"
+                            data-bs-target="#modalKegiatan">
+                            Selengkapnya
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- KONTAK -->
+<section id="kontak" class="contact-section py-5">
+    <div class="container text-center">
+        <span class="section-label">CONTACT US</span>
+        <h2 class="fw-bold">Mari Bergabung Bersama Kami!</h2>
+        <p class="text-secondary">
+            Wujudkan masa depan cerah melalui pendidikan berkualitas.
+        </p>
+
+        <button class="btn btn-brand"
+            data-bs-toggle="modal"
+            data-bs-target="#modalKontak">
+            Hubungi Kami
+        </button>
+    </div>
+</section>
+
+<!-- MODAL AKADEMIK -->
+<div class="modal fade" id="modalAkademik" tabindex="-1">
+    <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h5 class="modal-title">Program Akademik</h5>
+                <button class="btn-close" data-bs-dismiss="modal"></button>
+            </div>
+            <div class="modal-body">
+                Program akademik dirancang untuk meningkatkan
+                pengetahuan, keterampilan, dan prestasi siswa
+                melalui pembelajaran berkualitas.
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- MODAL EKSTRAKURIKULER -->
+<div class="modal fade" id="modalEkskul" tabindex="-1">
+    <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h5 class="modal-title">Ekstrakurikuler</h5>
+                <button class="btn-close" data-bs-dismiss="modal"></button>
+            </div>
+            <div class="modal-body">
+                Kegiatan ekstrakurikuler meliputi olahraga,
+                seni, musik, dan organisasi untuk mengembangkan
+                bakat serta kreativitas siswa.
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- MODAL FASILITAS -->
+<div class="modal fade" id="modalFasilitas" tabindex="-1">
+    <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h5 class="modal-title">Fasilitas Sekolah</h5>
+                <button class="btn-close" data-bs-dismiss="modal"></button>
+            </div>
+            <div class="modal-body">
+                Sekolah menyediakan laboratorium, perpustakaan,
+                ruang kelas, dan fasilitas pendukung lainnya
+                untuk menunjang kegiatan belajar.
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- MODAL PRESTASI -->
+<div class="modal fade" id="modalPrestasi" tabindex="-1">
+    <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h5 class="modal-title">Prestasi Sekolah</h5>
+                <button class="btn-close" data-bs-dismiss="modal"></button>
+            </div>
+            <div class="modal-body">
+                Sekolah mendukung siswa untuk mengikuti berbagai
+                perlombaan dan meraih prestasi akademik
+                maupun nonakademik.
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- MODAL PENGAJAR -->
+<div class="modal fade" id="modalPengajar" tabindex="-1">
+    <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h5 class="modal-title">Tenaga Pengajar</h5>
+                <button class="btn-close" data-bs-dismiss="modal"></button>
+            </div>
+            <div class="modal-body">
+                Guru dan staf sekolah siap membimbing,
+                mengarahkan, serta mendukung perkembangan siswa.
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- MODAL KEGIATAN -->
+<div class="modal fade" id="modalKegiatan" tabindex="-1">
+    <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h5 class="modal-title">Kegiatan Sekolah</h5>
+                <button class="btn-close" data-bs-dismiss="modal"></button>
+            </div>
+            <div class="modal-body">
+                Kegiatan sekolah meliputi acara peringatan hari besar,
+                pentas seni, perlombaan, dan kegiatan kebersamaan siswa.
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- MODAL KONTAK -->
+<div class="modal fade" id="modalKontak" tabindex="-1">
+    <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h5 class="modal-title">Informasi Kontak</h5>
+                <button class="btn-close" data-bs-dismiss="modal"></button>
+            </div>
+            <div class="modal-body">
+                Terima kasih telah tertarik dengan Smart Future School.
+                Silakan kunjungi sekolah untuk mendapatkan
+                informasi lebih lanjut.
+            </div>
+        </div>
+    </div>
+</div>
+
+</main>
+
+<!-- FOOTER -->
+<footer class="brand-footer py-4">
+    <div class="container text-center">
+        <p class="mb-0">
+            &copy; 2026 Smart Future School. All Rights Reserved.
+        </p>
+    </div>
+</footer>
+
+<!-- BOOTSTRAP BUNDLE -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
